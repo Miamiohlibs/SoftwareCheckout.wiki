@@ -4,3 +4,5 @@ Links:
 * DAM tool (campus LDAP): https://community.miamioh.edu/directory-accounts/
   * search for "patron" to find lists related to library patron permissions lists
 * Adobe user management API documentation: https://adobe-apiplatform.github.io/umapi-documentation/en/
+* Adobe Amin Console: https://adminconsole.adobe.com/overview
+  * Documentation: https://helpx.adobe.com/enterprise/managing/user-guide.html
