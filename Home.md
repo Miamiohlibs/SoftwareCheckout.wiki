@@ -1,6 +1,7 @@
 Links:
 * LibCal Checkout Page
   * Public: https://muohio.libcal.com/equipment
+  * Library Staff: https://muohio.libcal.com/reserve/StaffAdobeCC
   * Admin: https://muohio.libcal.com/admin/equipment
 * SoftwareCheckout Update Link: https://ulblwebt03.lib.miamioh.edu:9000/
 * DAM tool (campus LDAP): https://community.miamioh.edu/directory-accounts/
