@@ -9,3 +9,4 @@ Links:
 * Adobe user management API documentation: https://adobe-apiplatform.github.io/umapi-documentation/en/
 * Adobe Admin Console: https://adminconsole.adobe.com/overview
   * Documentation: https://helpx.adobe.com/enterprise/managing/user-guide.html
+* Adobe Developer Console: https://console.adobe.io/projects (manage the API keys)
